@@ -31,7 +31,7 @@ jobs:
         run: pnpm run build
 
       - name: Create Release Pull Request
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           pr-title: 'ci(release): create new release'
           commit-message: 'ci(release): create new release'
